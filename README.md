@@ -241,7 +241,6 @@ A public site, a parent and student portal, and an admin panel behind one secure
 | 🏙️ | **Build With Bharat 2.0**, team Localhost | CivicPulse |
 | 🎙️ | **Google GenAI APAC Academy Hackathon 2026**, team Void Walkers | VedaVoice AI |
 | 💼 | **Data Visualization Analyst Intern**, Excelerate (Aug – Sep 2025) | Looker Studio · pandas · SQL |
-| 🐍 | **Python Programming Intern**, CodSoft (Aug – Oct 2025) | Python |
 | 🏢 | **Co-founder & VP Tech**, Kaiketsu Tech | Client builds & MVP delivery |
 
 <img src="assets/h-stats.svg" width="100%" alt="Numbers · आँकड़े"/>
